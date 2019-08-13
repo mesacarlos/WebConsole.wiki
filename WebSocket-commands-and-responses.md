@@ -37,7 +37,7 @@ Ask server for the CPU usage percentage.
 Example usage: `CPUUSAGE`
 
 Responds with:  
-**[1001](#1001-cpuusage)** CpuUsage object
+**[1001](#1001-cpu-usage)** CpuUsage object
 
 
 ### **RAMUSAGE**
@@ -46,7 +46,7 @@ Ask server for the amount of free, used and total RAM for that Java VM instance.
 Example usage: `RAMUSAGE`
 
 Responds with:  
-**[1002](#1001-ramusage)** RAMUsage object
+**[1002](#1001-ram-usage)** RAMUsage object
 
 
 ## Responses

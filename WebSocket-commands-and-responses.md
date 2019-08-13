@@ -6,8 +6,7 @@ Technical info below! This is only important to you if you are considering creat
 ### **LOGIN _(password)_**
 Logs user in into server. This is the first command client should send to server. Login is required in order to run any of the other commands.
 
-Example usage:
-`LOGIN myPassw0rd`
+Example usage: `LOGIN myPassw0rd`
 
 Responds with:
 * **[200](#200-processed)** If password was correct
@@ -17,11 +16,37 @@ Responds with:
 ### **EXEC _(command)_**
 Execute a command into the Minecraft Server console as if you were typing into the real console.
 
-Example usage:
-`EXEC say Hello from WebConsole!`
+Example usage: `EXEC say Hello from WebConsole!`
 
 Responds with:  
 This message does not generate a response itself, but WebConsole will send you the console output generated for your command with a **[010](#010-console-output) message**.
+
+
+### **PLAYERS**
+Ask server for the number of connected and total players.
+
+Example usage: `PLAYERS`
+
+Responds with:  
+**[1000](#1000-players)** Players object
+
+
+### **CPUUSAGE**
+Ask server for the CPU usage percentage.
+
+Example usage: `CPUUSAGE`
+
+Responds with:  
+**[1001](#1001-cpuusage)** CpuUsage object
+
+
+### **RAMUSAGE**
+Ask server for the amount of free, used and total RAM for that Java VM instance.
+
+Example usage: `RAMUSAGE`
+
+Responds with:  
+**[1002](#1001-ramusage)** RAMUsage object
 
 
 ## Responses
@@ -44,7 +69,7 @@ Tells the client that a previously sended command was sucessfully processed.
 
 Extra parameters:
 * **respondsTo**: Command that originated this response.
-* **message**: User-readable message containing additional info.
+* **message**: User-readable message for this object.
 
 Example response:  
 ```
@@ -57,7 +82,7 @@ A sended command does not exist or was not understood by server.
 
 Extra parameters:
 * **respondsTo**: Command that originated this response.
-* **message**: User-readable message containing additional info.
+* **message**: User-readable message for this object.
 
 Example response:  
 ```
@@ -69,9 +94,50 @@ Example response:
 First message that client will receive when connecting to a server. Informs that login is required with a valid password in order to start executing commands.
 
 Extra parameters:
-* **message**: User-readable message containing additional info.
+* **message**: User-readable message for this object.
 
 Example response:  
 ```
 {status: 401, statusDescription: "Login Required", message: "Connection started, waiting login"}
+```
+
+
+### 1000 Players
+Retrieves number of connected and total players in the server
+
+Extra parameters:
+* **connectedPlayers**: Number of connected players.
+* **maxPlayers**: Maximum number of player slots.
+* **message**: User-readable message for this object.
+
+Example response:  
+```
+{status: 1000, statusDescription: "Players", connectedPlayers: 0, maxPlayers: 20, message: "Currently 0 connected players for a maximum of 20"}
+```
+
+
+### 1001 CPU Usage
+Retrieves percentage of CPU used by the host machine.
+
+Extra parameters:
+* **usage**: Percentage of CPU used by the host machine.
+* **message**: User-readable message for this object.
+
+Example response:  
+```
+{status: 1001, statusDescription: "CPU Usage", usage: 8.7, message: "Usage is 8.7%"}
+```
+
+
+### 1002 RAM Usage
+Retrieves amount of free, used and total RAM for that Java VM instance.
+
+Extra parameters:
+* **free**: Free amount of memmory.
+
+* **message**: User-readable message for this object.
+
+Example response:  
+```
+{status: 1001, statusDescription: "CPU Usage", usage: 8.7, message: "Usage is 8.7%"}
 ```

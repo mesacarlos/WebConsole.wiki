@@ -1,7 +1,8 @@
-If you want to use WebSockets Secure (An encrypted connection between Client and Server instead of sending plaintext) you need to enable it replacing `useSSL: false` to `useSSL: true` in your config.yml and generating your keystore.jks. You can achieve this by generating a selfsigned certificate or using a valid one, like a Let's Encrypt certificate.
+# Configure SSL with WebConsole
+If you want to use WebSockets Secure with WebConsole (An encrypted connection between Client and Server instead of sending plaintext) you need to enable it replacing `useSSL: false` to `useSSL: true` in your config.yml and generating your keystore.jks. You can achieve this by generating a selfsigned certificate or using a valid one, like a Let's Encrypt certificate.
 
 
-##### Selfsigned certificate
+### Selfsigned certificate
 
 The fast way, but only recommended for testing purposes. Generate your certificate by running this command on your machine
 
@@ -16,7 +17,7 @@ Then, to enable connections from your browser remember to first navigate to http
 **NOTE: Your browser will stop trusting your certificate in some hours/days, this will cause WebConsole being unable to connect to your server. To solve this, repeat this last step (Just browse to the URL and click on connect anyway)**
 
 
-##### Let's Encrypt certificate (or any PEM certificates)
+### Let's Encrypt certificate (or any PEM certificates)
 
 WebConsole does not support PEM certificates, so you will need to convert it to create your keystore.jks file. Follow the steps mentioned in [this guide](https://gist.github.com/xkr47/920ffe94f6a4c171ee59), also explained here:
 

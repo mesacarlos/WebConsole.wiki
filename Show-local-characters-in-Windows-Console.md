@@ -1,4 +1,4 @@
-If you are using WebConsole in a Minecraft Server hosted in a PC running Microsoft Windows, you will probably notice that if you change plugin's language from English to your local one (as Spanish, Portuguese, Russian, etc), it may output weird characters. This issue does not occur in Linux.. Here it is an example:
+If you are using WebConsole in a Minecraft Server hosted in a PC running Microsoft Windows, you will probably notice that if you change plugin's language from English to your local one (as Spanish, Portuguese, Russian, etc), it may output weird characters. This issue does not occur in Linux. Here it is an example:
 
 This is what, by default, Minecraft outputs to us:  
 ![Weird chars screenshot](https://i.imgur.com/OKmDfXN.png)

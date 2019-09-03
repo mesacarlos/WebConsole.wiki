@@ -87,7 +87,7 @@ Example response:
 
 
 ### 400 Unknown Command
-A sended command does not exist or was not understood by server.
+A sent command does not exist or was not understood by server.
 
 Available since: `v1.0`
 

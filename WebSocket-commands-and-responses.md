@@ -61,7 +61,7 @@ Available since: `v1.5`
 Example usage: `READLOGFILE`
 
 Responds with:  
-This message does not generate a response itself, instead WebConsole will send you all the lines inside latest.log as a **[010](#010-console-output) message**.
+This message does not generate a response itself, instead WebConsole will send you all the lines inside latest.log as **[010](#010-console-output) messages** (one message per line).
 
 
 ## Responses

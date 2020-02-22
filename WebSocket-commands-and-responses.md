@@ -54,6 +54,16 @@ Responds with:
 **[1002](#1002-ram-usage)** RAMUsage object
 
 
+### **READLOGFILE**
+Ask server for the full latest.log file.
+
+Available since: `v1.5`  
+Example usage: `READLOGFILE`
+
+Responds with:  
+This message does not generate a response itself, instead WebConsole will send you all the lines inside latest.log as a **[010](#010-console-output) message**.
+
+
 ## Responses
 All responses are sent into a JSON string. Every response will contain a `status` and `statusDescription` parameter to allow the client know the response type. All possibilities are shown below.
 

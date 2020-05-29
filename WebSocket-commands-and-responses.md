@@ -73,11 +73,12 @@ Sends a line printed in Minecraft console.
 Available since: `v1.0`
 
 Extra parameters:
+* **time**: String that contains HH:mm:ss (hour:minute:seconds) when this line was printed OR null if a time prefix is already printed. **Since v1.6**
 * **message**: Contains the console line printed into real console.
 
 Example response:  
 ```
-{status: 10, statusDescription: "Console Output", message: "[Server] Hello from WebConsole!"}
+{status: 10, statusDescription: "Console Output", time: "10:05:50", message: "[Server] Hello from WebConsole!"}
 ```
 
 

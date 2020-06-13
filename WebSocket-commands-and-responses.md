@@ -164,12 +164,12 @@ Retrieves amount of free, used and total RAM for that Java VM instance.
 Available since: `v1.1`
 
 Extra parameters:
-* **free**: Free amount of memmory.
-* **used**: Used amount of memmory.
-* **max**: Maximum amount of memmory.
+* **free**: Free amount of memory.
+* **used**: Used amount of memory.
+* **max**: Maximum amount of memory.
 * **message**: User-readable message for this object.
 
 Example response:  
 ```
-{"status":1002,"statusDescription":"RAM Usage","free":471,"used":519,"max":990,"message":"471 free, 519 used, 990 maximum memmory"}
+{"status":1002,"statusDescription":"RAM Usage","free":471,"used":519,"max":990,"message":"471 free, 519 used, 990 maximum memory"}
 ```

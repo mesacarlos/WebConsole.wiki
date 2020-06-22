@@ -82,13 +82,15 @@ Example response:
 ```
 
 
-### 200 Processed
-Tells the client that a previously sended command was sucessfully processed.
+### 200 LoggedIn
+Tells the client that a previously sended LOGIN command was successful.
 
 Available since: `v1.0`
 
 Extra parameters:
 * **respondsTo**: Command that originated this response.
+* **username**: Username of the user logged in.
+* **as**: Type of user (ADMIN or VIEWER).
 * **message**: User-readable message for this object.
 
 Example response:  

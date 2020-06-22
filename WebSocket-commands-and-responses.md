@@ -10,7 +10,7 @@ Available since: `v1.0`
 Example usage: `LOGIN myPassw0rd`
 
 Responds with:
-* **[200](#200-processed)** If password was correct
+* **[200](#200-loggedin)** If password was correct
 * **[401](#401-login-required)** If password was incorrect
 
 

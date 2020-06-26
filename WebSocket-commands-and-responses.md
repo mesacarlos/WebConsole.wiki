@@ -95,7 +95,7 @@ Extra parameters:
 
 Example response:  
 ```
-{status: 200, statusDescription: "Processed", respondsTo: "LOGIN ********", message: "Logged In"}
+{status: 200, statusDescription: "LoggedIn", respondsTo: "LOGIN ********", message: "Logged In"}
 ```
 
 

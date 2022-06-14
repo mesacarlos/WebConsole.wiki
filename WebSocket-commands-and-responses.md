@@ -56,6 +56,16 @@ Responds with:
 **[1002](#1002-ram-usage)** RAMUsage object
 
 
+### **TPS**
+Ask server for current TPS.
+
+Available since: `v2.4`  
+Example usage: `{command: "TPS", token: "75dc2171-6d59-4784-9b8e-823209ca765d"}`
+
+Responds with:  
+**[1003](#1003-tps)** TPS object
+
+
 ### **READLOGFILE**
 Ask server for the full latest.log file.
 
@@ -177,4 +187,19 @@ Extra parameters:
 Example response:  
 ```
 {"status":1002,"statusDescription":"RAM Usage","free":471,"used":519,"max":990,"message":"471 free, 519 used, 990 maximum memory"}
+```
+
+
+### 1003 TPS
+Retrieves TPS info.
+
+Available since: `v2.4`
+
+Extra parameters:
+* **tps**: Current TPS.
+* **message**: User-readable message for this object.
+
+Example response:  
+```
+{"status":1003,"statusDescription":"TPS","tps":19,"message":"TPS 19"}
 ```
